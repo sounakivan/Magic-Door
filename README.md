@@ -66,11 +66,8 @@ Audio clips and haptic values are stored in per-object ScriptableObject assets. 
 
 ## What I Would Improve Next
 
-- **[ ]** [YOUR ITEM — e.g. "Add a door handle animation that plays on unlock"]
-- **[ ]** [YOUR ITEM — e.g. "Support multiple key anchors on the same door"]
-- **[ ]** [YOUR ITEM — e.g. "Replace polling in LockedKnobFeedback with a proper observer pattern"]
-- **[ ]** [YOUR ITEM — e.g. "Add a save/load system to persist door and key state between sessions"]
-- **[ ]** [YOUR ITEM — e.g. "Introduce a difficulty layer where keys must be found in the environment"]
+- Improve edge cases for the key disappearing when you remove the key from the keyhole. 
+- Add some more UX affordances, like a pointer to the keyhole in case users missed where to attach the key, and other UX helpers like controller tooltips. 
 
 ---
 
