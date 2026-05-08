@@ -7,18 +7,18 @@
 ## How to Run
 
 **Requirements**
-- Unity `[VERSION]` (URP)
-- Meta XR All-in-One SDK `[VERSION]`
+- Unity 6000.0.55F1 (URP)
+- Meta XR All-in-One SDK 201
 - Target platform: Android (Meta Quest 2 / 3 / Pro)
 
 **Steps**
 1. Clone the repo and open the project in Unity.
-2. Open the scene at `Assets/Scenes/[SCENE NAME]`.
+2. Open the scene at `Assets/Scenes/Door Scene`.
 3. Connect your Quest headset via USB and enable Developer Mode.
 4. In **File → Build Settings**, confirm the platform is set to **Android**.
 5. Hit **Build and Run** (or use Meta Quest Developer Hub for wireless deployment).
 
-> The project does not require any external API keys or backend services.
+OR download the APK here and sideload to your headset: https://drive.google.com/file/d/1KzQauf6phouWcAaL1tpT5NgebhEVTIIE/view?usp=sharing
 
 ---
 
