@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28a918d169115ef47ba24b2692ae4794, type: 3}
+  m_Name: Key Feedback
+  m_EditorClassIdentifier: 
+  hoverSound: {fileID: 0}
+  grabSound: {fileID: 8300000, guid: 48b512f2ab0ead942bd9f459967f455e, type: 3}
+  attachSound: {fileID: 8300000, guid: 63fc6858c3ed4ec4bba374eee435040c, type: 3}
+  hoverHapticAmplitude: 0.1
+  hoverHapticDuration: 0.05
+  grabHapticAmplitude: 0.5
+  grabHapticDuration: 0.1
+  attachHapticAmplitude: 0.8
+  attachHapticDuration: 0.15
